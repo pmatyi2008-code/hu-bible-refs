@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hu-bible-refs"
+version = "0.1.0"
+description = "Offline Hungarian Bible reference parser and formatter"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "hu-bible-refs contributors"}]
+keywords = ["hungarian", "bible", "scripture", "reference", "parser"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+hu-bible-refs = "hubibleref:main"
+
+[tool.setuptools]
+py-modules = ["hubibleref"]
