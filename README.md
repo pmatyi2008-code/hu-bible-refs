@@ -1,3 +1,4 @@
+
 # hu-bible-refs
 
 Hungarian Bible-reference parser and formatter for Python. It turns common forms such as `Jn 3:16`, `1Móz 1,1–3` and `Zsolt 23` into structured references without requiring a Bible text database or an internet connection.
@@ -6,11 +7,15 @@ Hungarian Bible-reference parser and formatter for Python. It turns common forms
 
 ## Install
 
+From a checkout:
+
 ```bash
-pip install hu-bible-refs
+git clone https://github.com/pmatyi2008-code/hu-bible-refs.git
+cd hu-bible-refs
+pip install .
 ```
 
-Or run from a checkout:
+You can also run the CLI directly from the checkout:
 
 ```bash
 python -m hubibleref "Jn 3:16"
